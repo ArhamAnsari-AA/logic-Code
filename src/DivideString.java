@@ -8,6 +8,7 @@ public class DivideString{
         int partSize = input.length() / n;
         int index = 0;
 
+
         for (int i = 0; i < n; i++) {
             for (int j = 0; j < partSize; j++) {
                 System.out.print(input.charAt(index++));
